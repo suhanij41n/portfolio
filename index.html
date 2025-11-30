@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>SUHANI — PROJECTS</title>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700;900&family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#060606;--ink:#fff;--muted:#b9c0c6;--accent:#ffd166;--gap:28px}
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0;background:var(--bg);color:var(--ink);font-family:Fraunces,Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial}
+
+    /* FORCE ALL TEXT TO UPPERCASE */
+    body{letter-spacing:0.6px;text-transform:uppercase}
+
+    /* LAYOUT */
+    .wrap{max-width:1100px;margin:7vh auto;padding:6vh 6vw}
+    header{display:flex;justify-content:space-between;align-items:center}
+    .brand{display:flex;flex-direction:column}
+    .logo{font-weight:900;font-size:20px}
+    .sub{color:var(--muted);font-size:12px;margin-top:6px}
+
+    /* HERO — BOLD, PRIMING, STORYTELLING (VERY SHORT) */
+    .hero{margin:48px 0 16px}
+    .hero h1{font-size:55px;line-height:0.9;margin:0;font-weight:900}
+    .hero p{margin:18px 0 0;color:var(--muted);font-size:14px;max-width:70ch}
+
+    /* GRID */
+    .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:var(--gap);margin-top:34px}
+    @media(max-width:920px){.grid{grid-template-columns:1fr}}
+
+    /* CARD MINIMAL */
+    .card{display:flex;align-items:center;gap:20px;padding:20px;border-radius:12px;background:transparent;border:1px solid rgba(255,255,255,0.03);cursor:pointer;transition:transform .28s cubic-bezier(.2,.9,.2,1),box-shadow .28s}
+    .card:hover{transform:translateY(-12px);box-shadow:0 40px 80px rgba(0,0,0,0.6)}
+    .card:focus{outline:3px solid rgba(255,209,102,0.12)}
+
+    /* ART — conceptual SVG panels */
+    .art{width:140px;height:92px;border-radius:10px;flex:0 0 140px;display:flex;align-items:center;justify-content:center}
+    .art svg{width:100%;height:100%;display:block;border-radius:10px}
+
+    /* META */
+    .meta{flex:1}
+    .title{font-size:20px;margin:0;font-weight:900}
+    .tiny{color:var(--muted);font-size:12px;margin-top:8px}
+
+    /* ACTION */
+    .action{display:flex;flex-direction:column;align-items:flex-end;gap:8px}
+    .open{background:transparent;border:1px solid rgba(255,255,255,0.06);padding:9px 14px;border-radius:10px;font-weight:900;text-decoration:none;color:var(--ink);font-size:13px}
+    .label{font-size:11px;color:var(--muted)}
+
+    /* FOOTER */
+    footer{margin-top:48px;color:var(--muted);font-size:13px;display:flex;justify-content:space-between;align-items:center}
+
+    /* INTERACTIONS: MICROSTORY ON HOVER */
+    .story{position:fixed;right:36px;top:20vh;max-width:320px;padding:18px;border-radius:12px;background:rgba(255,255,255,0.03);backdrop-filter:blur(6px);color:var(--muted);font-size:13px;pointer-events:none;opacity:0;transform:translateY(6px);transition:opacity .24s,transform .24s}
+    .story.show{opacity:1;transform:translateY(0)}
+
+    /* CURSOR PULSE */
+    .pulse{position:fixed;pointer-events:none;z-index:9999;width:36px;height:36px;border-radius:50%;background:var(--accent);mix-blend-mode:screen;transform:translate(-50%,-50%);opacity:0.95}
+
+    /* KEEP IT CLEAN — NO IMAGES CLUTTER */
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <div class="logo">SUHANI JAIN</div>
+        <div class="sub">PROJECT PORTFOLIO • 2025</div>
+      </div>
+    </header>
+
+    <section class="hero" aria-labelledby="heroTitle">
+      <h1 id="heroTitle">EVERYTHING BELOW IS TECHNICALLY LEGAL</h1>
+      <p>THIS PAGE IS A SERIES OF SHORT SCENES OF EACH PROJECT I HAVE BUILT WITH UNREASONABLE PRECISION. CLICK OPEN TO VIEW THE WORK.</p>
+    </section>
+
+    <main>
+      <div class="grid" role="list">
+
+        <!-- 1. STARTUP INVESTMENT: GITHUB -->
+        <article class="card" tabindex="0" role="listitem" data-story="A SEED SPROUTS: MODELS THAT TURN RAW STARTUP SIGNALS INTO INVESTMENT HUNCHES.">
+          <div class="art" aria-hidden="true">
+            <!-- conceptual SVG: seed sprout + spark -->
+            <svg viewBox="0 0 300 200" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <rect width="100%" height="100%" fill="#0b0b0b"/>
+              <g transform="translate(20,20)">
+                <ellipse cx="60" cy="140" rx="72" ry="26" fill="#0b0b0b" stroke="#ffd166" stroke-width="6" opacity="0.07"/>
+                <path d="M90 110 C88 70 120 40 140 60 C160 80 152 110 140 120" fill="#ffd166" opacity="0.06"/>
+                <g transform="translate(60,40)">
+                  <path d="M0 60 C8 30 36 8 56 6" stroke="#ffd166" stroke-width="8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+                  <circle cx="56" cy="6" r="8" fill="#ffd166"/>
+                </g>
+              </g>
+            </svg>
+          </div>
+
+          <div class="meta">
+            <div class="title">STARTUP INVESTMENT ANALYSIS — 2025</div>
+            <div class="tiny">A GENERATIVE AI/ML TOOL THAT SUMMARIZES STARTUPS & PREDICTS POTENTIAL.</div>
+          </div>
+
+          <div class="action">
+            <a class="open" href="https://github.com/suhanij41n/AI-Powered-Startup-Investment-Analysis" target="_blank">OPEN</a>
+            <div class="label">GITHUB</div>
+          </div>
+        </article>
+
+        <!-- 2. CUSTOMER SEGMENTATION: NOTION -->
+        <article class="card" tabindex="0" role="listitem" data-story="CLUSTERS AND HUMANS: GROUPS EMERGE FROM PATTERNS — WE SEE WHO MATTERS MOST.">
+          <div class="art" aria-hidden="true">
+            <!-- conceptual SVG: clustered circles -->
+            <svg viewBox="0 0 300 200" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+              <rect width="100%" height="100%" fill="#060606"/>
+              <g transform="translate(20,20)">
+                <circle cx="50" cy="60" r="22" fill="#a0f0d1" opacity="0.95"/>
+                <circle cx="92" cy="86" r="34" fill="#7bd389" opacity="0.9"/>
+                <circle cx="38" cy="118" r="18" fill="#6fe6b8" opacity="0.7"/>
+                <circle cx="130" cy="48" r="14" fill="#c7f8e6" opacity="0.6"/>
+              </g>
+            </svg>
+          </div>
+
+          <div class="meta">
+            <div class="title">CUSTOMER SEGMENTATION ANALYSIS — 2025</div>
+            <div class="tiny">RFM + K-MEANS TO IDENTIFY HIGH-VALUE COHORTS.</div>
+          </div>
+
+          <div class="action">
+            <a class="open" href="https://www.notion.so/esgproject/Customer-Segmentation-Analysis-Using-RFM-K-Means-233dd3ecc28280f683c7ddb51c9feb09" target="_blank">OPEN</a>
+            <div class="label">NOTION</div>
+          </div>
+        </article>
+
+        <!-- 3. ESG VISUAL ANALYZER: NOTION -->
+        <article class="card" tabindex="0" role="listitem" data-story="PLANET AS SCORECARD: VISUAL INSIGHTS THAT WEIGHT ENVIRONMENT AND SOCIETY.">
+          <div class="art" aria-hidden="true">
+            <!-- conceptual SVG: leaf + grid -->
+            <svg viewBox="0 0 300 200" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+              <rect width="100%" height="100%" fill="#060606"/>
+              <g transform="translate(18,14)">
+                <path d="M40 120 C60 80 110 60 140 40" stroke="#9be3ff" stroke-width="8" fill="none" stroke-linecap="round"/>
+                <path d="M160 46 C178 70 170 104 146 124 C130 138 106 146 84 142" fill="#7c5cff" opacity="0.12"/>
+                <circle cx="220" cy="60" r="10" fill="#9be3ff" opacity="0.9"/>
+              </g>
+            </svg>
+          </div>
+
+          <div class="meta">
+            <div class="title">ESG VISUAL ANALYZER — 2025</div>
+            <div class="tiny">POWER BI SCORECARD FOR ENVIRONMENT, SOCIAL & GOVERNANCE METRICS.</div>
+          </div>
+
+          <div class="action">
+            <a class="open" href="https://esgproject.notion.site/ESG-Risk-Sustainability-Scorecard-1-2b0dd3ecc282815992e7db8035eef317?source=copy_link" target="_blank">OPEN</a>
+            <div class="label">NOTION</div>
+          </div>
+        </article>
+
+        <!-- 4. INDIAN CRIME ANALYSIS: GITHUB -->
+        <article class="card" tabindex="0" role="listitem" data-story="MAP OF HURDLES: A HISTORICAL LOOK AT WHO IS AFFECTED AND WHERE.">
+          <div class="art" aria-hidden="true">
+            <!-- conceptual SVG: magnifier + map pin -->
+            <svg viewBox="0 0 300 200" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+              <rect width="100%" height="100%" fill="#060606"/>
+              <g transform="translate(18,12)">
+                <path d="M60 120 C84 92 124 78 158 70" stroke="#ff9bb4" stroke-width="6" fill="none" stroke-linecap="round"/>
+                <circle cx="168" cy="66" r="18" fill="#ff6f91" opacity="0.95"/>
+                <path d="M40 140 L72 108" stroke="#ffd166" stroke-width="4" stroke-linecap="round"/>
+              </g>
+            </svg>
+          </div>
+
+          <div class="meta">
+            <div class="title">INDIAN CRIME ANALYSIS AGAINST SC — 2025</div>
+            <div class="tiny">HISTORICAL TRENDS AND REGIONAL DISPARITIES, REPRODUCIBLE NOTEBOOKS.</div>
+          </div>
+
+          <div class="action">
+            <a class="open" href="https://github.com/suhanij41n/CrimeAgainstSCAnalysis" target="_blank">OPEN</a>
+            <div class="label">GITHUB</div>
+          </div>
+        </article>
+
+      </div>
+    </main>
+
+    <footer>
+      <div class="sub">MINIMAL. CONCEPTUAL. INTENTIONAL</div>
+      <div class="sub">MADE BY SUHANI — suhanijain1802@gmail.com</div>
+    </footer>
+  </div>
+
+  <div class="pulse" id="pulse"></div>
+  <div class="story" id="story">PRIMING TEXT</div>
+
+  <script>
+    // PULSE FOLLOWER
+    const pulse = document.getElementById('pulse');
+    document.addEventListener('mousemove', e=>{pulse.style.left = e.clientX + 'px'; pulse.style.top = e.clientY + 'px'});
+
+    // SHOW MICRO STORY WHEN HOVERING A CARD
+    const story = document.getElementById('story');
+    document.querySelectorAll('.card').forEach(card=>{
+      card.addEventListener('mouseenter', ()=>{
+        const s = card.dataset.story || '';
+        story.innerText = s.toUpperCase();
+        story.classList.add('show');
+      });
+      card.addEventListener('mouseleave', ()=>{story.classList.remove('show');});
+      // keyboard access
+      card.addEventListener('focus', ()=>{const s = card.dataset.story || ''; story.innerText = s.toUpperCase(); story.classList.add('show');});
+      card.addEventListener('blur', ()=>{story.classList.remove('show');});
+      // enter opens
+      card.addEventListener('keydown', e=>{if(e.key==='Enter'){const a=card.querySelector('a.open'); if(a) window.open(a.href,'_blank');}});
+
+      // NEW: clicking anywhere on the card (except when clicking a real link) opens the project's link
+      card.addEventListener('click', e=>{
+        // if user clicked on an <a> (the OPEN link) or inside a link, let the browser handle it (prevents double-open)
+        if (e.target.closest('a')) return;
+        const a = card.querySelector('a.open');
+        if (a) window.open(a.href, '_blank');
+      });
+    });
+
+    // ENSURE LINKS OPEN DIRECTLY 
+    document.querySelectorAll('a.open').forEach(a=>{a.addEventListener('click', ()=>{/* noop - default opens */});});
+  </script>
+</body>
+</html>
